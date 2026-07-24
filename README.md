@@ -1,17 +1,4 @@
 # SENTIMENT-ANALYSIS
-
-COMAPNY: CODETECH IT SOLUTIONS
-
-NAME: G.ROHIT
-
-INTERN ID: CTIS2378
-
-DOMAIN: DATA ANALYTICS
-
-DURATION: 4 WEEKS
-
-MENTOR: N.SANTOSH
-
 This task performs Sentiment Analysis on textual data such as tweets, reviews, or comments using Natural Language Processing (NLP) techniques. The notebook demonstrates the complete workflow including data preprocessing, feature extraction, machine learning model implementation, and insight generation.
 
 Project Objectives
